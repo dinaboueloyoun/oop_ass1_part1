@@ -1,0 +1,166 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\ConsoleApp8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C24AE5EA-ED16-4565-9A7C-53AFDCB37D2D}|ConsoleApp8.csproj|c:\\users\\user\\source\\repos\\consoleapp8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C24AE5EA-ED16-4565-9A7C-53AFDCB37D2D}|ConsoleApp8.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C24AE5EA-ED16-4565-9A7C-53AFDCB37D2D}|ConsoleApp8.csproj|c:\\users\\user\\source\\repos\\consoleapp8\\q7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C24AE5EA-ED16-4565-9A7C-53AFDCB37D2D}|ConsoleApp8.csproj|solutionrelative:q7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C24AE5EA-ED16-4565-9A7C-53AFDCB37D2D}|ConsoleApp8.csproj|c:\\users\\user\\source\\repos\\consoleapp8\\q6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C24AE5EA-ED16-4565-9A7C-53AFDCB37D2D}|ConsoleApp8.csproj|solutionrelative:q6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C24AE5EA-ED16-4565-9A7C-53AFDCB37D2D}|ConsoleApp8.csproj|c:\\users\\user\\source\\repos\\consoleapp8\\q5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C24AE5EA-ED16-4565-9A7C-53AFDCB37D2D}|ConsoleApp8.csproj|solutionrelative:q5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C24AE5EA-ED16-4565-9A7C-53AFDCB37D2D}|ConsoleApp8.csproj|c:\\users\\user\\source\\repos\\consoleapp8\\q4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C24AE5EA-ED16-4565-9A7C-53AFDCB37D2D}|ConsoleApp8.csproj|solutionrelative:q4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C24AE5EA-ED16-4565-9A7C-53AFDCB37D2D}|ConsoleApp8.csproj|c:\\users\\user\\source\\repos\\consoleapp8\\q3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C24AE5EA-ED16-4565-9A7C-53AFDCB37D2D}|ConsoleApp8.csproj|solutionrelative:q3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C24AE5EA-ED16-4565-9A7C-53AFDCB37D2D}|ConsoleApp8.csproj|c:\\users\\user\\source\\repos\\consoleapp8\\q2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C24AE5EA-ED16-4565-9A7C-53AFDCB37D2D}|ConsoleApp8.csproj|solutionrelative:q2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C24AE5EA-ED16-4565-9A7C-53AFDCB37D2D}|ConsoleApp8.csproj|c:\\users\\user\\source\\repos\\consoleapp8\\q1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C24AE5EA-ED16-4565-9A7C-53AFDCB37D2D}|ConsoleApp8.csproj|solutionrelative:q1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Q7.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ConsoleApp8\\Q7.cs",
+              "RelativeDocumentMoniker": "Q7.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ConsoleApp8\\Q7.cs",
+              "RelativeToolTip": "Q7.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T13:25:45.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Q6.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ConsoleApp8\\Q6.cs",
+              "RelativeDocumentMoniker": "Q6.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ConsoleApp8\\Q6.cs",
+              "RelativeToolTip": "Q6.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T13:23:00.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Q5.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ConsoleApp8\\Q5.cs",
+              "RelativeDocumentMoniker": "Q5.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ConsoleApp8\\Q5.cs",
+              "RelativeToolTip": "Q5.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T13:19:26.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Q4.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ConsoleApp8\\Q4.cs",
+              "RelativeDocumentMoniker": "Q4.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ConsoleApp8\\Q4.cs",
+              "RelativeToolTip": "Q4.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T13:15:56.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Q3.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ConsoleApp8\\Q3.cs",
+              "RelativeDocumentMoniker": "Q3.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ConsoleApp8\\Q3.cs",
+              "RelativeToolTip": "Q3.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T13:12:05.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Q2.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ConsoleApp8\\Q2.cs",
+              "RelativeDocumentMoniker": "Q2.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ConsoleApp8\\Q2.cs",
+              "RelativeToolTip": "Q2.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T13:07:14.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Q1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ConsoleApp8\\Q1.cs",
+              "RelativeDocumentMoniker": "Q1.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ConsoleApp8\\Q1.cs",
+              "RelativeToolTip": "Q1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T13:04:50.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ConsoleApp8\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ConsoleApp8\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAkwAoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T13:02:32.909Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
